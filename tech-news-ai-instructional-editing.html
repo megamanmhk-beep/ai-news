@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>指令剪片新時代 | Tech News Pillar Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap');
+        body { font-family: 'Noto Sans TC', sans-serif; background-color: #f9fafb; }
+        .hero-gradient { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .feature-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body>
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-black text-indigo-600">TECH<span class="text-gray-800">TRENDS</span></div>
+            <div class="hidden md:flex space-x-8 text-gray-600 font-medium">
+                <a href="#" class="hover:text-indigo-600">最新消息</a>
+                <a href="#" class="hover:text-indigo-600">AI 專題</a>
+                <a href="#" class="hover:text-indigo-600">軟體評測</a>
+            </div>
+            <button class="bg-indigo-600 text-white px-5 py-2 rounded-full text-sm font-bold hover:bg-indigo-700">訂閱週報</button>
+        </div>
+    </nav>
+
+    <header class="hero-gradient text-white py-16 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <span class="bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest">AI & Creativity</span>
+            <h1 class="text-4xl md:text-5xl font-black mt-6 mb-6 leading-tight">
+                指令剪片新時代：<br>AI 讓影片自動縮放、上字幕與加入 Emoji
+            </h1>
+            <p class="text-lg text-indigo-100 leading-relaxed max-w-2xl mx-auto">
+                過去需要耗費數小時的繁瑣剪輯，現在只需一句話。隨著 AI 技術成熟，「指令式剪片」正徹底改變內容創作的遊戲規則。
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 -mt-10">
+        
+        <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12 mb-12">
+            <p class="text-gray-700 text-xl leading-loose mb-8">
+                過去，剪輯一部短影音需要耗費數小時在調整時間軸、手動縮放畫面與對位字幕；現在，創作者不再需要精通複雜的軟體操作，只需透過文字指令，<span class="text-indigo-600 font-bold">AI 就能化身專業剪輯師</span>。
+            </p>
+
+            <hr class="border-gray-100 my-10">
+
+            <h2 class="text-3xl font-bold text-gray-900 mb-10 text-center">三大自動化核心功能</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <div class="feature-card bg-indigo-50 p-6 rounded-xl border border-indigo-100">
+                    <div class="text-4xl mb-4">🔍</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">智慧鏡頭縮放 <br><span class="text-indigo-500 text-sm">Auto-Zoom</span></h3>
+                    <p class="text-gray-600 leading-relaxed">AI 能自動偵測畫面中的主體。當提到重點時，AI 會模擬攝影師進行平滑特寫，解決單機位拍攝的枯燥感。</p>
+                </div>
+
+                <div class="feature-card bg-purple-50 p-6 rounded-xl border border-purple-100">
+                    <div class="text-4xl mb-4">⌨️</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">動態文字與特效 <br><span class="text-purple-500 text-sm">Dynamic Captions</span></h3>
+                    <p class="text-gray-600 leading-relaxed">透過 ASR 語音辨識生成準確繁體字幕，並根據語氣節奏自動添加跳動動畫、變色或陰影。</p>
+                </div>
+
+                <div class="feature-card bg-pink-50 p-6 rounded-xl border border-pink-100">
+                    <div class="text-4xl mb-4">🤩</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">語意化 Emoji 植入 <br><span class="text-pink-500 text-sm">Semantic Emoji</span></h3>
+                    <p class="text-gray-600 leading-relaxed">AI 分析文案情緒，在提到「驚喜」或「省錢」時自動插入對應表情，免去在素材庫大海撈針。</p>
+                </div>
+            </div>
+        </div>
+
+        <section class="mb-16">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">零基礎如何上手？</h2>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                        目前主流工具如 <span class="font-bold text-black">CapCut (剪映)</span>、<span class="font-bold text-black">Adobe Premiere Pro</span> 及 <span class="font-bold text-black">Descript</span> 均已內建這些 AI 功能。
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center text-gray-700">
+                            <span class="w-6 h-6 bg-green-500 text-white rounded-full flex items-center justify-center mr-3 text-xs">✓</span> 上傳原片讓 AI 進行初步分析
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <span class="w-6 h-6 bg-green-500 text-white rounded-full flex items-center justify-center mr-3 text-xs">✓</span> 套用自動化範本或輸入簡單指令
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <span class="w-6 h-6 bg-green-500 text-white rounded-full flex items-center justify-center mr-3 text-xs">✓</span> 幾分鐘內產出具備專業質感的內容
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 bg-gray-200 h-64 w-full rounded-2xl flex items-center justify-center text-gray-400 font-bold italic">
+                    [ 示意圖：AI 剪輯介面展示 ]
+                </div>
+            </div>
+        </section>
+
+        <div class="bg-gray-900 rounded-2xl p-10 text-center text-white mb-20">
+            <h2 class="text-2xl font-bold mb-4">未來的剪輯重點：從「技術」轉向「創意」</h2>
+            <p class="text-gray-400 max-w-2xl mx-auto">
+                即便是不懂軟體的素人，也能製作出高流量品質的內容。這項技術的普及，讓我們能將精力完全投注在腳本的發想上。
+            </p>
+        </div>
+    </main>
+
+    <footer class="bg-white border-t border-gray-100 py-10 text-center text-gray-500 text-sm">
+        © 2026 TechTrends Media. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
